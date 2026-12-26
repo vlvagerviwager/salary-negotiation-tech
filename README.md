@@ -35,6 +35,7 @@ Never accept a counter-offer - HN | https://news.ycombinator.com/item?id=1262411
 What | URL
 ---|---
 Pay transparency survey template | https://github.com/cherscarlett/pay-transparency-survey
+U.S. relocation calculator: estimate the salary needed in another metro to keep the same purchasing power | https://secondsummit.ai/jobs-data/paycheck/
 
 ## By a guest account on Pastebin (the original post was deleted):
 
